@@ -1,0 +1,51 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          title 'method one: use proc means, alpha = 0.05, two sided test';
+5
+6          PROC MEANS DATA=sashelp.class n mean stderr lclm uclm alpha=0.05 vardef=df;
+7           class sex;
+8           VAR height;
+9           OUTPUT OUT=xxtmp N=n MEAN=mean STDERR=stderr LCLM=lclm Uclm=uclm;
+10         RUN;
+NOTE: PROC MEANS
+NOTE: Output dataset WORK.XXTMP has 3 observations and 8 variables.
+NOTE: PROC MEANS statement used.
+11
+12         *** method three: use proc summary - this is the correct one;
+13
+14         PROC MEANS DATA=sashelp.class noprint;
+15          class sex;
+16          VAR height;
+17          OUTPUT OUT=xxtmp_1 N=n MEAN=mean STDERR=stderr LCLM=lclm UCLM=uclm;
+18         RUN;
+NOTE: PROC MEANS
+NOTE: Output dataset WORK.XXTMP_1 has 3 observations and 8 variables.
+NOTE: PROC MEANS statement used.
+19
+20         DATA xxtmp_2;
+21          SET xxtmp_1;
+22          lo=mean - (TINV (0.975 , n-1) * stderr);
+23          hi=mean + (TINV (0.975 , n-1) * stderr);
+24         RUN;
+NOTE: DATA WORK.XXTMP_2
+
+
+NOTE: There were 3 observations read from the data set WORK.XXTMP_1.
+NOTE: The data set WORK.XXTMP_2 has 3 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+25
+26         title 'method two: use proc summary - this is the correct one';
+27
+28         proc print data=xxtmp_2;
+29         run;
+NOTE: PROC PRINT data=WORK.XXTMP_2
+
+
+NOTE: There were 3 observations read from the data set WORK.XXTMP_2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

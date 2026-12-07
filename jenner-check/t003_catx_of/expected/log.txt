@@ -1,0 +1,43 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data one;
+5             length x1-x4 $1;
+6             input x1-x4;
+7             datalines;
+11         ;
+12         run;
+NOTE: DATA WORK.ONE
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: The data set WORK.ONE has 3 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+13         data two;
+14            set one;
+15            SP='^';
+16            test1=catx(sp, of x1-x4);
+17            test2=trim(left(x1)) || sp || trim(left(x2)) || sp || trim(left(x3)) || sp ||
+18               trim(left(x4));
+19         run;
+NOTE: DATA WORK.TWO
+
+
+NOTE: There were 3 observations read from the data set WORK.ONE.
+NOTE: The data set WORK.TWO has 3 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+20
+21         proc print data=two;
+22         run;
+NOTE: PROC PRINT data=WORK.TWO
+
+
+NOTE: There were 3 observations read from the data set WORK.TWO.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

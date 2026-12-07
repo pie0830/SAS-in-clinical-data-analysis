@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_call_sortc",
+  "source_file": "problem/call_sortc.sas",
+  "source_blob_sha": "78f12e4334268a3c1d9f3d0cc7799bdde2210151",
+  "source_commit": "8f23ec56cbc852d348ab7ef8d6971132afc55ff1",
+  "notes": "first DATA _null_ step of the file (CALL SORTC on an array); the rest of the file is a fragment without data"
+}

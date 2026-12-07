@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ci_proc_means",
+  "source_file": "Bio-stat/95_CI.sas",
+  "source_blob_sha": "14d4ce30821069ccbe86186747fff2144c81e911",
+  "source_commit": "8f23ec56cbc852d348ab7ef8d6971132afc55ff1",
+  "notes": "PROC MEANS confidence limits by sex on sashelp.class plus manual TINV interval; copied unmodified"
+}

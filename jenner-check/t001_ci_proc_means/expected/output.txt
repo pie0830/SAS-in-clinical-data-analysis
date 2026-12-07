@@ -1,0 +1,24 @@
+                                method one: use proc means, alpha = 0.05, two sided test                               1
+                                                                                    07:27 Monday, December 7, 2026
+
+                                                  The MEANS Procedure
+
+                                     Analysis Variable : Height Height in inches
+
+                              N                                             Lower 95%       Upper 95%
+                  Gender    Obs     N            Mean       Std Error     CL for Mean     CL for Mean
+                  -----------------------------------------------------------------------------------
+                  F           9     9      58.9000000       1.4978689      55.4459082      62.3540918
+
+                  M          10    10      63.5000000       1.4931696      60.1222156      66.8777844
+                  -----------------------------------------------------------------------------------
+
+                                 method two: use proc summary - this is the correct one                                2
+                                                                                    07:27 Monday, December 7, 2026
+
+         Obs    Sex    _TYPE_    _FREQ_     n      mean      stderr      lclm       uclm        lo         hi
+
+          1               0        19      19    61.3211    1.16282    58.8781    63.7640    58.8781    63.7640
+          2      F        1         9       9    58.9000    1.49787    55.4459    62.3541    55.4459    62.3541
+          3      M        1        10      10    63.5000    1.49317    60.1222    66.8778    60.1222    66.8778
+

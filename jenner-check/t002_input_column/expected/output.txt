@@ -1,0 +1,11 @@
+                                                   The Jenner System                07:27 Monday, December 7, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                          Cumulative    Cumulative
+                     ae                          Frequency     Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     01 HEADACHE                        1       25.00             1        25.00
+                     04 MI                              1       25.00             2        50.00
+                     05 HEDACHE                         1       25.00             3        75.00
+                     10 MYOCARDIAL INFARCTION           1       25.00             4       100.00
