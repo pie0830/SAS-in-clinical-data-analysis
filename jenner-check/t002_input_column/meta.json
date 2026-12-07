@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_input_column",
+  "source_file": "Aha-moment/input.sas",
+  "source_blob_sha": "c40a78732b9e87deabac417369a56c196b134186",
+  "source_commit": "8f23ec56cbc852d348ab7ef8d6971132afc55ff1",
+  "notes": "column and list INPUT with datalines, then PROC FREQ; copied unmodified"
+}

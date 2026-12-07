@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_catx_of",
+  "source_file": "problem/catx().sas",
+  "source_blob_sha": "770bcdd9d47266cb5ef21815a0d47ed94a9c728d",
+  "source_commit": "8f23ec56cbc852d348ab7ef8d6971132afc55ff1",
+  "notes": "second half of the file (catx with OF list vs manual concatenation); first half needs an external mddt library and is omitted"
+}

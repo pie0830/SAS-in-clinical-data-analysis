@@ -1,0 +1,43 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data club1;
+5             input Idno Name $18.
+6                Team $ 25-30 Startwght Endwght;
+7             datalines;
+10         ;
+11         run;
+NOTE: DATA WORK.CLUB1
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.CLUB1 has 2 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+12
+13         /*$ 25-30中的$声明了Name变量为字符型，25-30声明了Name取dataline里的第25-30个字符*/
+14
+15         /*理解了上一个注释之后，下面这段程序就懂了*/
+16
+17         data adverse;
+18            input subjectid $ 1-7 ae $ 9-41;
+19            datalines;
+24            ;
+25            run;
+NOTE: DATA WORK.ADVERSE
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: The data set WORK.ADVERSE has 4 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26
+27         proc freq
+28                 data = adverse;
+29                 tables ae;
+30         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

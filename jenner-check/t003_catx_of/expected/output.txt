@@ -1,0 +1,8 @@
+                                                   The Jenner System                07:27 Monday, December 7, 2026     1
+
+                                Obs    x1    x2    x3    x4    SP    test1      test2
+
+                                 1     A     B     C     D     ^     A^B^C^D    A^B^C^D
+                                 2     E           F     G     ^     E^F^G      E^ ^F^G
+                                 3     H                 J     ^     H^J        H^ ^ ^J
+
